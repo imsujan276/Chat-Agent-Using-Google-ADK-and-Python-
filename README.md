@@ -23,6 +23,7 @@ This project integrates your Google ADK customer service agent with Flask, provi
 
 **GOOGLE ADK EXAMPLE**
   - [Customer support agent](https://github.com/google/adk-samples/tree/main/python/agents/customer-service)
+  - [Google ADK Builtin tools](https://google.github.io/adk-docs/tools/built-in-tools/#vertex-ai-search)
 
 1. **Install Dependencies**
    ```bash

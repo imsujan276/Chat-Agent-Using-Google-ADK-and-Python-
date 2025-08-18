@@ -1,6 +1,9 @@
 import logging
 import warnings
+
 from google.adk import Agent
+from google.adk.tools import google_search
+
 from .config import Config
 from .prompts import GLOBAL_INSTRUCTION, INSTRUCTION
 from .shared_libraries.callbacks import (
@@ -38,6 +41,7 @@ root_agent = Agent(
     instruction=INSTRUCTION,
     name=configs.agent_settings.name,
     tools=[
+        google_search,
         send_call_companion_link,
         approve_discount,
         sync_ask_for_approval,
